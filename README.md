@@ -47,7 +47,7 @@ You need [Claude Code](https://claude.com/claude-code). Pick whichever way you u
 
 Answer `y` to "Add marketplace?", then press Enter to install it for your user (every session). A settings screen follows, where the defaults are fine. You'll see `Installed task-progress-bar. Plugin is now active.`, and the bar works straight away.
 
-**From PowerShell, Command Prompt or any shell**:
+**From PowerShell, Command Prompt or any shell** (macOS steps are below):
 
 ```
 claude plugin install task-progress-bar --marketplace Bll4z3/claude-task-progress-bar
@@ -56,6 +56,34 @@ claude plugin install task-progress-bar --marketplace Bll4z3/claude-task-progres
 **In the Claude desktop app** (where `/plugin` isn't available): click **+** next to the prompt box, choose **Plugins**, then **Add marketplace** and enter `Bll4z3/claude-task-progress-bar`. Then choose **Add plugin** and pick **task-progress-bar**.
 
 Once it's installed for your user, it loads in the desktop app's Code tab too.
+
+### macOS
+
+The plugin works the same on a Mac: there's nothing extra to install, and the bar uses the system font (San Francisco).
+
+1. If you don't have Claude Code yet, open **Terminal** and install it:
+
+   ```bash
+   curl -fsSL https://claude.ai/install.sh | bash
+   ```
+
+2. Install the plugin. Either run this in Terminal:
+
+   ```bash
+   claude plugin install task-progress-bar --marketplace Bll4z3/claude-task-progress-bar
+   ```
+
+   …or start `claude` and type this at its prompt:
+
+   ```
+   /plugin install task-progress-bar --marketplace Bll4z3/claude-task-progress-bar
+   ```
+
+   Answer `y` to "Add marketplace?", then press Return to install it for your user.
+
+3. **In the Claude desktop app for Mac**, click **+** next to the prompt box, choose **Plugins**, then **Add marketplace** and enter `Bll4z3/claude-task-progress-bar`. Then choose **Add plugin** and pick **task-progress-bar**.
+
+Run `/taskbar demo` to check it's working. In a Mac terminal session, a finished list may show a macOS notification instead of playing the chime.
 
 ### Try it
 
