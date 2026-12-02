@@ -1,0 +1,35 @@
+{
+  "name": "task-progress-bar",
+  "version": "0.2.0",
+  "description": "A live pixel-matrix progress bar above the prompt that follows Claude's own task list.",
+  "author": { "name": "Bll4z3" },
+  "license": "MIT",
+  "repository": "https://github.com/Bll4z3/claude-task-progress-bar",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "halfCredit": {
+      "type": "boolean",
+      "title": "Count the in-progress task as half done",
+      "description": "When on, the task Claude is working on counts as 0.5 toward the percentage, so the bar moves while a long task runs.",
+      "default": false
+    },
+    "stallMinutes": {
+      "type": "number",
+      "title": "Stall warning after (minutes)",
+      "description": "Minutes without any tool activity on the in-progress task before the dot turns amber and says Stalled?.",
+      "default": 3
+    },
+    "doneAlert": {
+      "type": "boolean",
+      "title": "Alert when all tasks finish",
+      "description": "Plays a soft chime (or a notification where the surface has one) when the whole list is done.",
+      "default": true
+    },
+    "compact": {
+      "type": "boolean",
+      "title": "Compact mode",
+      "description": "Show only the status dot, the Tasks pill and the percentage.",
+      "default": false
+    }
+  }
+}

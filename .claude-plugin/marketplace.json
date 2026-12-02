@@ -1,0 +1,11 @@
+{
+  "name": "claude-task-progress-bar",
+  "owner": { "name": "Bll4z3" },
+  "plugins": [
+    {
+      "name": "task-progress-bar",
+      "source": "./",
+      "description": "A live pixel-matrix progress bar above the prompt that follows Claude's own task list."
+    }
+  ]
+}
